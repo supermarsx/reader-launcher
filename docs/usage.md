@@ -20,7 +20,7 @@ All settings below belong in `[general]`.
 | `extra_params`, `preset` | Optional viewer-specific arguments from the INI. `preset` selects an entry in the `[presets]` section; support for each argument depends on the viewer. Leave these unset for ordinary PDF opening. |
 | `console` | Requests console output for help and version messages. |
 
-The launcher exposes some command-line overrides, but its argument handling can miss the last switch and forward launcher flags to the viewer. Use the INI for reliable settings. The launcher exit status alone is not proof that the viewer opened the document.
+**Note for 0.26.1:** The launcher can collapse repeated spaces inside a quoted filename. For example, `Quarter  1.pdf` can be passed as `Quarter 1.pdf`. If a filename has repeated spaces, open that exact PDF directly in the viewer instead. For launcher settings, use the INI: this release can miss the last switch and forward launcher flags to the viewer. A zero exit code does not confirm the viewer opened the document.
 
 ## Logging
 

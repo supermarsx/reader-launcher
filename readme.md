@@ -47,7 +47,7 @@ Use the actual full executable path on your PC. `sleep=500` waits half a second;
 | Symptom | Check |
 | --- | --- |
 | Viewer isn't found or the wrong one opens | Set an explicit `execpath`, keep `autodiscover=0`, and confirm the INI is one folder above the EXE. |
-| PDF doesn't open | Try the same PDF directly in the viewer. Quote paths containing spaces, and check the selected viewer actually opens. |
+| PDF doesn't open, or a different PDF opens | In 0.26.1, the launcher can collapse repeated spaces even in a quoted filename. For those names, open the exact PDF directly in the viewer. |
 | Antivirus blocks the executable | Don't bypass the warning. Check that the asset came from the release, [compare its checksum](docs/usage.md#verify-a-download), and report a persistent detection. |
 
 ## More
