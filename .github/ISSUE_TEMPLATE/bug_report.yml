@@ -1,0 +1,30 @@
+name: Bug report
+description: Report a Reader Launcher problem with a redacted example.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use invented filenames and redact logs. Do not attach real PDFs or report security details here. See [private reporting](https://github.com/supermarsx/reader-launcher/security/policy).
+  - type: input
+    id: versions
+    attributes:
+      label: Launcher, Windows, and viewer versions
+      description: Include the launcher build and package type if known.
+      placeholder: Reader Launcher 0.26.1 ZIP, Windows 11, SumatraPDF 3.x
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the execution mode and a minimal redacted INI or command if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual result
+      description: Say whether the viewer opened the wrong file, no file, or failed to start.
+    validations:
+      required: true

@@ -1,0 +1,18 @@
+name: Feature request
+description: Describe a workflow Reader Launcher could improve.
+title: "[Feature]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the situation without private files or identifying paths.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would make it easier?
+      description: Mention alternatives and any effect on config, installer, or existing shortcuts.
+    validations:
+      required: true
