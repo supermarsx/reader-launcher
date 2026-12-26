@@ -5,6 +5,7 @@
 A small Windows utility that opens a PDF in your installed viewer after an optional delay. Use it in a shortcut or a local script when you need to choose the viewer or control when it starts. It does not install a PDF viewer or change your Windows default apps.
 
 [![Download latest release](https://img.shields.io/badge/download-latest%20release-b42532?style=flat-square)](https://github.com/supermarsx/reader-launcher/releases/latest)
+[![Docs](https://img.shields.io/badge/docs-handbook-b42532?style=flat-square)](https://supermarsx.github.io/reader-launcher/)
 [![Downloads](https://img.shields.io/github/downloads/supermarsx/reader-launcher/total?style=flat-square)](https://github.com/supermarsx/reader-launcher/releases)
 [![License](https://img.shields.io/badge/license-MIT-314155?style=flat-square)](license.md)
 
@@ -51,4 +52,4 @@ Use the actual full executable path on your PC. `sleep=500` waits half a second;
 
 ## More
 
-[Configuration, logging and download verification](docs/usage.md) · [Building and testing](docs/development.md) · [Changelog](changelog.md) · [License](license.md)
+[Handbook](https://supermarsx.github.io/reader-launcher/) · [Configuration](https://supermarsx.github.io/reader-launcher/usage.html) · [Troubleshooting](https://supermarsx.github.io/reader-launcher/troubleshooting.html) · [Building and testing](https://supermarsx.github.io/reader-launcher/development.html) · [Changelog](changelog.md) · [License](license.md)
