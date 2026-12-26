@@ -1,6 +1,8 @@
 (() => {
   "use strict";
   const index = [
+    ["PowerShell command builder", "builders.html#command-builder", "build command line quote apostrophe PDF file path copy"],
+    ["INI configuration builder", "builders.html#ini-builder", "build launcher.ini viewer executable explicit path autodiscover fixed delay copy config"],
   [
     "Download and extract",
     "index.html#install",
