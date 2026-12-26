@@ -12,13 +12,12 @@ A small Windows utility that opens a PDF in your installed viewer after an optio
 
 1. Install a PDF viewer, such as Adobe Acrobat Reader or SumatraPDF.
 2. On the [latest release](https://github.com/supermarsx/reader-launcher/releases/latest), download `reader_launcher_package.zip` and extract it to a folder you control. Prefer this standard package to the optional UPX-compressed package.
-3. In PowerShell, from the extracted folder, open a PDF:
+3. Before first launch, set the viewer’s full executable path in [`launcher.ini`](#choose-a-viewer-and-delay) and keep `autodiscover=0`. Automatic discovery is unreliable in 0.26.1.
+4. In PowerShell, from the extracted folder, open a PDF:
 
    ```powershell
    .\reader_launcher.exe 'C:\Users\Me\Documents\Example.pdf'
    ```
-
-With no `launcher.ini`, the launcher looks for a viewer in the registry and common installation folders. If it finds the wrong viewer or none at all, configure the path below.
 
 ## Choose a viewer and delay
 

@@ -6,6 +6,8 @@
 
 The executable reads `..\launcher.ini` relative to its own directory. Keep the executable in a dedicated subfolder and copy [the example INI](../launcher.example.ini) to the parent. Run without elevation for ordinary use. Keep the INI and viewer path under your control.
 
+**Before first launch on 0.26.1:** set `execpath` to the full path of a viewer executable you already have installed and set `autodiscover=0`. Automatic discovery is unreliable in this release. Do not rely on the launcher to find your viewer when the INI is missing.
+
 All settings below belong in `[general]`.
 
 | Setting | Meaning |
@@ -13,7 +15,7 @@ All settings below belong in `[general]`.
 | `execpath` | Full path to an installed viewer. Disable discovery to keep this choice fixed. |
 | `sleep` | Fixed delay in milliseconds. Defaults to 1000 when omitted; the example INI sets 500. |
 | `sleeprand`, `sleepmin`, `sleepmax` | Enable a random delay with `sleeprand=1`. The built-in bounds are 950 and 1950 milliseconds; the legacy key `sleeprandom` is read if the newer key is absent. |
-| `autodiscover`, `autodiscover_sources`, `autodiscover_persist` | The default search uses registry entries and common installation paths. Discovery is enabled automatically if the INI is missing. In a saved file, enable it explicitly with `autodiscover=1`. Leave `autodiscover_persist=0` to avoid writing a discovered path back to the INI. |
+| `autodiscover`, `autodiscover_sources`, `autodiscover_persist` | Keep `autodiscover=0` for 0.26.1. A missing INI enables discovery automatically; it is intended to search registry entries and common installation paths. `autodiscover_persist=0` prevents writing a discovered path back to the INI. |
 | `execstyle` | Keep `ShellExecute` for opening PDFs. `Run` and `RunWait` are available for legacy local integrations. Avoid shell-based launch modes for external input. |
 | `logenabled`, `logfile`, `logappend`, `loglevel` | Logging is off by default. See the example below. |
 | `debug`, `debugnosleep`, `debugnoexec` | Enable debug dialogs, skip the configured delay, or suppress the viewer launch. Set these in the INI. Suppressing launch does not by itself disable log writes or discovery persistence. |
